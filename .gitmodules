@@ -1,0 +1,3 @@
+[submodule "Inner/ko"]
+	path = Inner/ko
+	url = https://github.com/LoopingMobiusStrip/InnerSubTest
